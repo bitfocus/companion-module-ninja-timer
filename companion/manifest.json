@@ -15,12 +15,19 @@
 	],
 	"legacyIds": [],
 	"runtime": {
-		"type": "node18",
+		"type": "node22",
 		"api": "nodejs-ipc",
 		"apiVersion": "0.0.0",
 		"entrypoint": "../src/main.js"
 	},
 	"manufacturer": "Made by Jam Studios",
-	"products": ["Ninja Timer"],
-	"keywords": ["timer", "countdown", "broadcast", "osc"]
+	"products": [
+		"Ninja Timer"
+	],
+	"keywords": [
+		"timer",
+		"countdown",
+		"broadcast",
+		"osc"
+	]
 }
